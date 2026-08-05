@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Entorno virtual backend
+backend/.venv/
+
+# Modelos descargados (grandes, se obtienen con scripts/download_models.py)
+backend/models/*.bin
+backend/models/*.onnx
+
+# Datos generados en runtime (BD SQLite, ChromaDB, uploads)
+backend/data/*.db
+backend/data/chroma/
+backend/data/uploads/
+backend/data/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Variables de entorno (contienen API keys) — ver .env.example
+backend/.env
+frontend/.env
+
+# Herramientas locales del editor (opencode)
+.opencode/
+
+# Secretos / notas que pueden contener keys o datos locales
+feedback.txt
+cloud.PNG
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
